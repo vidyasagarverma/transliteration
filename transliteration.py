@@ -8,6 +8,7 @@ Original file is located at
 """
 
 import xml.etree.ElementTree as ET
+UNIT = 256
 tree = ET.parse('NEWS2018_DATASET_04//NEWS2018_M-EnHi_trn.xml')
 root = tree.getroot()
 root_child = list(root)
