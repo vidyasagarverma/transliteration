@@ -11,10 +11,10 @@ hi = joblib.load('metadata/hindi')
 model = Translator(UNIT, en, hi)
 
 model.load_weights('metadata/weights_2')
-st.title("Roman Devanagari Transliterator")
+st.title(" Devanagari ")
 
 input = st.text_input("Input", value = "Dukh")
 
 st.write("Output")
-
-st.subheader(model.translate([input])[0])
+output=model.translate([input])
+st.text_area(label =" ",value=output)
