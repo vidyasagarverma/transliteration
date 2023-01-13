@@ -16,5 +16,5 @@ st.title(" Devanagari ")
 input = st.text_input("Input")
 
 st.write("Output")
-output=model.translate([input])
+output=model.translate([input])[0]
 st.text_area(label =" ",value=output)
