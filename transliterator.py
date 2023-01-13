@@ -13,7 +13,7 @@ model = Translator(UNIT, en, hi)
 model.load_weights('metadata/weights_2')
 st.title(" Devanagari ")
 
-input = st.text_input("Input", value = "Dukh")
+input = st.text_input("Input")
 
 st.write("Output")
 output=model.translate([input])
