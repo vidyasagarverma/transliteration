@@ -8,7 +8,7 @@ Original file is located at
 """
 
 import xml.etree.ElementTree as ET
-tree = ET.parse('/content/Dataset/NEWS2018_M-EnHi_trn.xml')
+tree = ET.parse('transliteration/NEWS2018_DATASET_04//NEWS2018_M-EnHi_trn.xml')
 root = tree.getroot()
 root_child = list(root)
 data = {'source':[],'target':[]}
