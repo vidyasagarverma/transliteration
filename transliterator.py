@@ -2,8 +2,8 @@ import joblib
 
 import tensorflow as tf
 import streamlit as st
-
-from transliteration import Translator, UNIT
+UNIT=256
+from transliteration import Translator
 
 en = joblib.load('metadata/english')
 hi = joblib.load('metadata/hindi')
